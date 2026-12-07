@@ -16,4 +16,4 @@ Actualmente estoy **buscando una oportunidad de prácticas** donde aportar compr
 * **Herramientas:** Visual Studio, Git, GitHub
 
 #### 💼 Prácticas y contacto
-Abierto a oportunidades de **prácticas en empresa** en desarrollo de software, aplicaciones de escritorio o herramientas de datos. Si te interesa mi perfil o alguno de mis proyectos, puedes revisar mis repositorios aquí mismo o conectar conmigo en [LinkedIn](https://www.linkedin.com/in/ra%C3%BAl-velilla-l%C3%B3pez-3b08a1369/).
+Abierto a oportunidades de **prácticas en empresa** en desarrollo de software, aplicaciones de escritorio o herramientas de datos. Si te interesa mi perfil o alguno de mis proyectos, puedes revisar mis repositorios aquí mismo o conectar conmigo en [LinkedIn](https://www.linkedin.com/in/raul-velilla-lopez/).
